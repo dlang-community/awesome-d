@@ -276,7 +276,7 @@ Most documents and links are collected from the [D forum](https://forum.dlang.or
 *Programming languages written in D.*
 
 * [higgs](https://github.com/higgsjs/Higgs) - Higgs JavaScript Virtual Machine, implemented in D.
-* [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - Brainfuck interpreter, compiler and REPL written in D.
+* [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - A Brainfuck parser, interpreter, and compiler written in D.
 * [arsd.script](https://github.com/adamdruppe/arsd/blob/master/script.d) - A small script interpreter that builds on *arsd.jsvar* to be easily embedded inside and to have easy two-way interop with the host D program.
 * [Ever](https://github.com/evrlang/ever) - A High-Level Programming Language for Low-Level Purposes
 
@@ -390,6 +390,7 @@ Most documents and links are collected from the [D forum](https://forum.dlang.or
 
 ## CLI Applications
 
+* [brainfuck-cli](https://codeberg.org/GuineaPigUuhh/brainfuck-cli) - A simple CLI for Brainfuck-D.
 * [Literate](https://github.com/zyedidia/Literate) - A literate programming tool for any language.
 * [onedrive](https://github.com/abraunegg/onedrive) - #1 Free OneDrive Client for Linux.
 * [tshare](https://github.com/trikko/tshare) - Fast file sharing from cli, using transfer.sh.
