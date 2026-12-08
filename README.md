@@ -219,7 +219,7 @@ Most documents and links are collected from the [D forum](https://forum.dlang.or
 * [scons-d](https://scons.org/) - Scons has built-in support for building D projects, thanks to Russel Winder.
 * [premake](https://github.com/premake/premake-dlang) - Premake has built-in support for D projects
 * [reggae](https://github.com/atilaneves/reggae) - meta build system in D
-* [Makefile](https://github.com/bioinfornatics/MakefileForD) - Makefile template for D projects
+* [Makefile](https://github.com/agenturix/MakefileForD) - Makefile template for D projects
 * [cmake-d](https://github.com/dcarp/cmake-d) - CMake D Projects
 * [cook2](https://github.com/gecko0307/Cook2) - Fast incremental build tool intended for projects in D
 * [button](https://jasonwhite.io/button/) - A universal build system to build your software at the push of a button.
