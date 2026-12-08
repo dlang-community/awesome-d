@@ -276,7 +276,7 @@ Most documents and links are collected from the [D forum](https://forum.dlang.or
 *Programming languages written in D.*
 
 * [higgs](https://github.com/higgsjs/Higgs) - Higgs JavaScript Virtual Machine, implemented in D.
-* [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - Brainfuck parser, interpreter and compiler written in D.
+* [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - A Brainfuck parser, interpreter, and compiler written in D.
 * [arsd.script](https://github.com/adamdruppe/arsd/blob/master/script.d) - A small script interpreter that builds on *arsd.jsvar* to be easily embedded inside and to have easy two-way interop with the host D program.
 * [Ever](https://github.com/evrlang/ever) - A High-Level Programming Language for Low-Level Purposes
 
