@@ -322,6 +322,7 @@ Most documents and links are collected from the [D forum](https://forum.dlang.or
 * [serverino](https://github.com/trikko/serverino) - Small and ready-to-go http server, in D
 * [libasync](https://github.com/etcimon/libasync) - Cross-platform event loop library of asynchronous objects
 * [libhttp2](https://github.com/etcimon/libhttp2) - HTTP/2 library in D, translated from nghttp2
+* [autotouch-d](https://github.com/Autotouch-AI/autotouch-d) - Official D client SDK for the [Autotouch AI](https://www.autotouch.ai) B2B sales engagement REST API.
 
 *Full stack web frameworks.*
 
